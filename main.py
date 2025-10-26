@@ -20,3 +20,14 @@ while cnt_moves>0:
     else: print("ИЗМЕНИТЕ ИСХОДНЫЕ ДАННЫЕ")
     for i in range(3):
         print(hist[i])
+    if cnt_moves<=4:
+        if (hist[0][0]==hist[1][1]==hist[2][2])or (hist[0][0]==hist[1][0]==hist[2][0]) \
+            or (hist[0][1]==hist[1][1]==hist[2][1])or (hist[0][2]==hist[1][2]==hist[2][2])\
+                or (hist[0][0]==hist[0][1]==hist[0][2])or (hist[1][0]==hist[1][1]==hist[1][2])\
+                    or (hist[2][0]==hist[2][1]==hist[2][2])or (hist[0][2]==hist[1][1]==hist[2][0]):
+            if cnt_moves%2==0:
+                print("ПОБЕДИЛ Игрок1")
+            else:
+                print("ПОБЕДИЛ Игрок2")
+            break
+
